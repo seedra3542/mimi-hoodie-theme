@@ -1,0 +1,55 @@
+<Themes>
+  <Theme Name="Mimi Hoodie" GUID="{8839543f-1661-5f3a-b3da-717b133a3bb3}" BaseGUID="{1ded0138-47ce-435e-84ef-9ec1f439b749}" FallbackId="{1ded0138-47ce-435e-84ef-9ec1f439b749}">
+    <Category Name="Environment" GUID="{624ed9c3-bdfd-41fa-96c3-7c824ea32e3d}">
+      <Color Name="EnvironmentBackground"><Background Type="CT_RAW" Source="FF1C1112" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="ToolWindowBackground"><Background Type="CT_RAW" Source="FF241718" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="ToolWindowText"><Background Type="CT_RAW" Source="FFF3E6DD" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="ToolWindowBorder"><Background Type="CT_RAW" Source="FF422627" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="TitleBarActive"><Background Type="CT_RAW" Source="FF1C1112" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="TitleBarActiveText"><Background Type="CT_RAW" Source="FFF3E6DD" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandShelfBackgroundGradientBegin"><Background Type="CT_RAW" Source="FF1C1112" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandShelfBackgroundGradientMiddle"><Background Type="CT_RAW" Source="FF1C1112" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandShelfBackgroundGradientEnd"><Background Type="CT_RAW" Source="FF1C1112" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandBarGradientBegin"><Background Type="CT_RAW" Source="FF241718" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandBarGradientMiddle"><Background Type="CT_RAW" Source="FF241718" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandBarGradientEnd"><Background Type="CT_RAW" Source="FF241718" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandBarMenuBackgroundGradientBegin"><Background Type="CT_RAW" Source="FF241718" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandBarMenuBackgroundGradientEnd"><Background Type="CT_RAW" Source="FF241718" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="CommandBarTextActive"><Background Type="CT_RAW" Source="FFF3E6DD" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="FileTabBackground"><Background Type="CT_RAW" Source="FF241718" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="FileTabText"><Background Type="CT_RAW" Source="FFC4A99C" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="StatusBarDefault"><Background Type="CT_RAW" Source="FF764D3D" /><Foreground Type="CT_RAW" Source="FFF3E6DD" /></Color>
+      <Color Name="StatusBarDebugging"><Background Type="CT_RAW" Source="FFDE8F5F" /><Foreground Type="CT_RAW" Source="FF1C1112" /></Color>
+    </Category>
+    <Category Name="Text Editor Text Manager Items" GUID="{58e96763-1d3b-4e05-b6ba-ff7115fd0b7b}">
+      <Color Name="Plain Text"><Background Type="CT_RAW" Source="FF2C1D1E" /><Foreground Type="CT_RAW" Source="FFF3E6DD" /></Color>
+      <Color Name="Selected Text"><Background Type="CT_RAW" Source="FF553633" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+      <Color Name="Inactive Selected Text"><Background Type="CT_RAW" Source="FF422627" /><Foreground Type="CT_INVALID" Source="00000000" /></Color>
+    </Category>
+    <Category Name="Text Editor Language Service Items" GUID="{e0187991-b458-4f7e-8ca9-42c9a573b56c}">
+      <Color Name="Comment"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFA8877A" /></Color>
+      <Color Name="Keyword"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFF29C8C" /></Color>
+      <Color Name="String"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF93C47D" /></Color>
+      <Color Name="Number"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFC595AC" /></Color>
+      <Color Name="Identifier"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFF3E6DD" /></Color>
+      <Color Name="Operator"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFC4A99C" /></Color>
+    </Category>
+    <Category Name="Text Editor MEF Items" GUID="{75a05685-00a8-4ded-bae5-e7a50bfa929a}">
+      <Color Name="keyword - control"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFF29C8C" /></Color>
+      <Color Name="method name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFFFBD96" /></Color>
+      <Color Name="extension method name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFFFBD96" /></Color>
+      <Color Name="class name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF99C6F4" /></Color>
+      <Color Name="record class name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF99C6F4" /></Color>
+      <Color Name="struct name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF99C6F4" /></Color>
+      <Color Name="interface name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF99C6F4" /></Color>
+      <Color Name="enum name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF99C6F4" /></Color>
+      <Color Name="delegate name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF99C6F4" /></Color>
+      <Color Name="string - verbatim"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF93C47D" /></Color>
+      <Color Name="constant name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFC595AC" /></Color>
+      <Color Name="enum member name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFC595AC" /></Color>
+      <Color Name="parameter name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFF3E6DD" /></Color>
+      <Color Name="local name"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FFF3E6DD" /></Color>
+      <Color Name="line number"><Background Type="CT_INVALID" Source="00000000" /><Foreground Type="CT_RAW" Source="FF8E6F66" /></Color>
+    </Category>
+  </Theme>
+</Themes>

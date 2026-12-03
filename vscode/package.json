@@ -1,0 +1,22 @@
+{
+  "name": "mimi-hoodie-theme",
+  "displayName": "Mimi Hoodie",
+  "version": "0.1.0",
+  "publisher": "local",
+  "description": "A chocolate-brown dark theme inspired by Mimi.",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mimi Hoodie",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mimi-hoodie-color-theme.json"
+      }
+    ]
+  }
+}

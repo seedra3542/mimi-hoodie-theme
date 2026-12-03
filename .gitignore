@@ -1,0 +1,4 @@
+__pycache__/
+# Artwork belongs to its artists, so it stays out of the public copy
+bg.jpg
+preview/background-preview.png
