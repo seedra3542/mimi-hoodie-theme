@@ -1,7 +1,7 @@
 {
   "name": "mimi-hoodie-theme",
   "displayName": "Mimi Hoodie",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "local",
   "description": "A chocolate-brown dark theme inspired by Mimi.",
   "engines": {
@@ -10,6 +10,16 @@
   "categories": [
     "Themes"
   ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "scripts": {
+    "vscode:uninstall": "node ./uninstall.js"
+  },
   "contributes": {
     "themes": [
       {
@@ -17,6 +27,35 @@
         "uiTheme": "vs-dark",
         "path": "./themes/mimi-hoodie-color-theme.json"
       }
-    ]
+    ],
+    "commands": [
+      {
+        "command": "mimiHoodie.applyBackground",
+        "title": "Mimi: Apply Background"
+      },
+      {
+        "command": "mimiHoodie.removeBackground",
+        "title": "Mimi: Remove Background"
+      }
+    ],
+    "configuration": {
+      "title": "Mimi Hoodie",
+      "properties": {
+        "mimiHoodie.background.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "application",
+          "description": "Show the background picture. This edits one of VS Code's stylesheets."
+        },
+        "mimiHoodie.background.opacity": {
+          "type": "number",
+          "default": 0.1,
+          "minimum": 0.02,
+          "maximum": 0.4,
+          "scope": "application",
+          "description": "How strongly the picture shows."
+        }
+      }
+    }
   }
 }

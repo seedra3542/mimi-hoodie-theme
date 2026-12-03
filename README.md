@@ -24,20 +24,17 @@ Then press `Ctrl+K`, `Ctrl+T` and choose **Mimi Hoodie**.
 Double-click `dist/mimi-hoodie-theme-visualstudio.vsix`, then pick **Mimi Hoodie** in the
 theme settings.
 
-## Background picture for VS Code (optional, Windows)
+## Background picture in VS Code
 
-Needs Python. It uses the included `bg.jpg`; replace that file to use another picture.
+The extension adds `bg.jpg` faintly over the window when VS Code starts. Click
+**Reload Window** when it asks. After a VS Code update it puts the picture back.
 
-```powershell
-pip install pillow
-```
+To do this it edits one of VS Code's stylesheets, so VS Code may say the installation
+"appears corrupt".
 
-```powershell
-python background.py apply --opacity 0.10
-```
-
-This edits one of VS Code's stylesheets, so VS Code may say the installation "appears
-corrupt". Updates remove the picture. Undo it with `python background.py remove`.
+- Strength: the `mimiHoodie.background.opacity` setting (0.02 to 0.4, default 0.1).
+- Off or on: **Mimi: Remove Background** and **Mimi: Apply Background** in the Command Palette.
+- Uninstalling the extension removes the picture after VS Code restarts.
 
 ## Changing colors
 

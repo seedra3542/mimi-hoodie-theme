@@ -13,7 +13,7 @@ from syntax_map import SYNTAX
 ROOT = Path(__file__).parent
 NAME = "Mimi Hoodie"
 ID = "mimi-hoodie-theme"
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 PUBLISHER = "local"
 ROLES = ("comment", "keyword", "function", "type", "string", "number")
 
@@ -218,30 +218,61 @@ def write_zip(path, files):
             z.writestr(name, text)
 
 
+def background_settings():
+    """The package.json entries for the commands and settings in extension/."""
+    return {
+        "commands": [
+            {"command": "mimiHoodie.applyBackground", "title": "Mimi: Apply Background"},
+            {"command": "mimiHoodie.removeBackground", "title": "Mimi: Remove Background"},
+        ],
+        "configuration": {"title": NAME, "properties": {
+            "mimiHoodie.background.enabled": {
+                "type": "boolean", "default": True, "scope": "application",
+                "description": "Show the background picture. This edits one of VS Code's stylesheets.",
+            },
+            "mimiHoodie.background.opacity": {
+                "type": "number", "default": 0.1, "minimum": 0.02, "maximum": 0.4,
+                "scope": "application", "description": "How strongly the picture shows.",
+            },
+        }},
+    }
+
+
 def build_vscode(s, out):
     package = {
         "name": ID, "displayName": NAME, "version": VERSION, "publisher": PUBLISHER,
         "description": "A chocolate-brown dark theme inspired by Mimi.",
         "engines": {"vscode": "^1.80.0"}, "categories": ["Themes"],
+        "main": "./extension.js", "activationEvents": ["onStartupFinished"],
+        "extensionKind": ["ui"],
+        "scripts": {"vscode:uninstall": "node ./uninstall.js"},
         "contributes": {"themes": [
             {"label": NAME, "uiTheme": "vs-dark", "path": "./themes/mimi-hoodie-color-theme.json"}
-        ]},
+        ], **background_settings()},
     }
     files = {
         "package.json": json.dumps(package, indent=2),
         "themes/mimi-hoodie-color-theme.json": json.dumps(vscode_theme(s), indent=2),
     }
+    for name in ("extension.js", "background.js", "uninstall.js"):
+        files[name] = (ROOT / "extension" / name).read_text(encoding="utf-8")
+    files["bg.jpg"] = (ROOT / "bg.jpg").read_bytes()
+    files["README.md"] = (ROOT / "README.md").read_text(encoding="utf-8")
     folder = out / "vscode"
-    for name, text in files.items():
+    for name, content in files.items():
         (folder / name).parent.mkdir(parents=True, exist_ok=True)
-        (folder / name).write_text(text, encoding="utf-8")
+        if isinstance(content, bytes):
+            (folder / name).write_bytes(content)
+        else:
+            (folder / name).write_text(content, encoding="utf-8")
     manifest = vsix_manifest(
         '<InstallationTarget Id="Microsoft.VisualStudio.Code" />',
         '<Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true" />',
     )
     write_zip(out / "dist" / f"{ID}-vscode.vsix", {
         "extension.vsixmanifest": manifest,
-        "[Content_Types].xml": content_types([("json", "application/json")]),
+        "[Content_Types].xml": content_types([("json", "application/json"), ("js", "application/javascript"),
+                                           ("jpg", "image/jpeg"), ("md", "text/markdown")]),
         **{f"extension/{name}": text for name, text in files.items()},
     })
 
