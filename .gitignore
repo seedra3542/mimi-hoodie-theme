@@ -1,4 +1,3 @@
 __pycache__/
-# Artwork belongs to its artists, so it stays out of the public copy
-bg.jpg
+# Local mockup, not needed in the repo
 preview/background-preview.png

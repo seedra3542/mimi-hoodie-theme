@@ -1,7 +1,15 @@
 # Mimi Hoodie
 
 A chocolate-brown dark theme for VS Code and Visual Studio, with colors inspired by
-Mimi art (Typh and qloofie, going by the watermarks). No artwork is included.
+Mimi art.
+
+## Art credits
+
+- `art/`: by Typh ([ko-fi.com/typh](https://ko-fi.com/typh))
+- `bg.jpg`: by @qloofie
+
+The artwork belongs to its artists and is shared here with permission. Please don't
+repost or reuse it without asking them.
 
 ## VS Code
 
@@ -18,7 +26,7 @@ theme settings.
 
 ## Background picture for VS Code (optional, Windows)
 
-Needs Python. Put your own picture in this folder as `bg.jpg`.
+Needs Python. It uses the included `bg.jpg`; replace that file to use another picture.
 
 ```powershell
 pip install pillow
