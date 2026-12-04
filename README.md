@@ -26,8 +26,9 @@ theme settings.
 
 ## Background picture in VS Code
 
-The extension adds `bg.jpg` faintly over the window when VS Code starts. Click
-**Reload Window** when it asks. After a VS Code update it puts the picture back.
+The extension adds `bg.jpg` faintly over the window when VS Code starts. The first time,
+click **Quit VS Code** when it asks, then open VS Code again (reloading the window is
+not enough). After a VS Code update it puts the picture back the same way.
 
 To do this it edits one of VS Code's stylesheets, so VS Code may say the installation
 "appears corrupt".

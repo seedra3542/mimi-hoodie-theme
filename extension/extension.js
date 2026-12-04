@@ -20,11 +20,12 @@ async function sync(context) {
     vscode.window.showErrorMessage(`Mimi background could not be updated: ${error.message}`);
     return;
   }
+  // Reloading the window keeps the old stylesheet, so VS Code has to be restarted.
   const choice = await vscode.window.showInformationMessage(
-    "Mimi background updated. Reload the window to see it.",
-    "Reload Window"
+    "Mimi background updated. Quit VS Code and open it again to see it.",
+    "Quit VS Code"
   );
-  if (choice) vscode.commands.executeCommand("workbench.action.reloadWindow");
+  if (choice) vscode.commands.executeCommand("workbench.action.quit");
 }
 
 async function setEnabled(context, value) {

@@ -13,7 +13,7 @@ from syntax_map import SYNTAX
 ROOT = Path(__file__).parent
 NAME = "Mimi Hoodie"
 ID = "mimi-hoodie-theme"
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 PUBLISHER = "local"
 ROLES = ("comment", "keyword", "function", "type", "string", "number")
 
